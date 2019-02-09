@@ -1,4 +1,4 @@
-Esta página provee los datos de contacto y de interés que tienen los miembros del equipo.
+Esta página provee los datos de contacto y de interés que tienen los miembros del equipo. El objetivo es compartir esta información con los docentes del grupo de investigación
 
 <!DOCTYPE html>
 <html>
@@ -15,42 +15,77 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
     <th>Cosas por aprender</th>
   </tr>
   <tr>
-    <td></td>
+    <td>Carlos Hernan Cardona Taborda</td>
+    <td>3138064210</td>
+    <td>chcardonat@correo.udistrital.edu.co</td>
+    <td>Tesis de Maestría: Modelos de Visualización basados en sistemas dinámicos cognitivos</td>
+    <td>Desarrollo Web, Machine Learning, JAVA, PYTHON, </td>
+  </tr>
+  <tr>
+    <td>Cristian Lancheros</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
+    <td>Alejandro Luis</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
+    <td>Paula Avendaño</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
+    <td>Alejandro Morales</td>
     <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Edwin Pulido</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Nicolas Meneses</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>David Romero</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Sergio Lara</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Juan David Ariza</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Oscar Bautista</td>
     <td></td>
     <td></td>
     <td></td>
