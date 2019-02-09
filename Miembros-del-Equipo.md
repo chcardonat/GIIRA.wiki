@@ -26,7 +26,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
     <td>3219135190</td>
     <td>cclancherose@correo.udistrital.edu.co</td>
     <td></td>
-    <td>Java, Python, Cloud, IA</td>
+    <td>Java, Python, Cloud, IA, desarrollo web</td>
   </tr>
   <tr>
     <td>Alejandro Luis</td>
