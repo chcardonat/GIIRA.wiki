@@ -23,10 +23,10 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Cristian Lancheros</td>
+    <td>3219135190</td>
+    <td>cclancherose@correo.udistrital.edu.co</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Java, Python, Cloud, IA</td>
   </tr>
   <tr>
     <td>Alejandro Luis</td>
