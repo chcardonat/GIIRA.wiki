@@ -1,1 +1,1 @@
-Saludos. En estas páginas encontrarán información relacionada con el equipo de trabajo y son libres de probar líneas de código que GITHUB pueda interpretar, siempre y cuando no borren el contenido aquí expuesto
+Saludos. En estas páginas encontrarán información relacionada con el equipo de trabajo y son libres de probar líneas de código que GITHUB pueda interpretar, siempre y cuando no borren el contenido aquí expuesto.
