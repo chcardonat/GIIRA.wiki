@@ -3,6 +3,6 @@
 3. **Los resultados de la pregunta de investigación deben ser medibles.** La divulgación no tiene un tratamiento específico en el documento, por tanto no debería ir en la pregunta. El tipo de pregunta puede ser descriptiva, exploratoria, inferencial, predictiva, causal o mecanicista.
 4. Expresar la necesidad de realizar un análisis exploratorio, o generar una hipótesis sobre otro conjunto de datos utilizando el análisis inferencial.
 5. **La justificación metodológica tiene dificultades.** No se pretende establecer que es lo que se debería esperar del uso de un sistema de visualización. ¿Cuáles son las categorías de visualización?
-6. El marco teórico debe hacer alusión a documentos que muestren de manera concreta y fundamental la implementación de sistemas de visualización.** Además, se debe modelar la visualización usando sistemas dinámicos.**
+6. El marco teórico debe hacer alusión a documentos que muestren de manera concreta y fundamental la implementación de sistemas de visualización.**Además, se debe modelar la visualización usando sistemas dinámicos.**
 7. **Se proponen actividades de revisión bibliográfica.** Se debe proponer una metodología de evaluación y una implementación para un sistema de visualización que utilice sistemas dinámicos.
 8. Revisar objetivos para establecer objetivos para establecer objetivos prácticos. No se observa la creatividad e innovación para dar a conocer la información.
