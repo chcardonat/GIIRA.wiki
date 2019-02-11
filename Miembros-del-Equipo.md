@@ -44,7 +44,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Alejandro Morales</td>
-    <td></td>
+    <td>Github: alejomora999</td>
     <td></td>
     <td></td>
     <td></td>
