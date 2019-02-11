@@ -30,14 +30,14 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Alejandro Luis</td>
-    <td></td>
+    <td>Github: ElLuchoMan</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Paula Avendaño</td>
-    <td></td>
+    <td>Github: paulitaavc@gmail.com</td>
     <td></td>
     <td></td>
     <td></td>
@@ -50,8 +50,8 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
     <td></td>
   </tr>
   <tr>
-    <td>Edwin Pulido</td>
-    <td></td>
+    <td>Edwin Garcia</td>
+    <td>Github: edaagapu</td>
     <td></td>
     <td></td>
     <td></td>
@@ -65,7 +65,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>David Romero</td>
-    <td></td>
+    <td>Github: Forceron</td>
     <td></td>
     <td></td>
     <td></td>
@@ -86,7 +86,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Oscar Bautista</td>
-    <td></td>
+    <td>Github: adba98</td>
     <td></td>
     <td></td>
     <td></td>
