@@ -72,7 +72,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Sergio Lara</td>
-    <td></td>
+    <td>Github: SagLara</td>
     <td></td>
     <td></td>
     <td></td>
