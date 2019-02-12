@@ -58,7 +58,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Nicolas Meneses</td>
-    <td>Github: nicko2308</td>
+    <td>Github: nickomg2308</td>
     <td></td>
     <td></td>
     <td></td>
