@@ -79,7 +79,7 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>Juan David Ariza</td>
-    <td></td>
+    <td>Github: Ariiza13</td>
     <td></td>
     <td></td>
     <td></td>
