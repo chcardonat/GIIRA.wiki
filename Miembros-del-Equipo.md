@@ -65,8 +65,8 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
   </tr>
   <tr>
     <td>David Romero</td>
-    <td>Github: Forceron</td>
-    <td></td>
+    <td>3057089079</td>
+    <td>daromeror@correo.udistrital.edu.co</td>
     <td></td>
     <td></td>
   </tr>
