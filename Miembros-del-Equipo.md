@@ -36,6 +36,13 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
     <td></td>
   </tr>
   <tr>
+    <td>David Romero</td>
+    <td>3057089079</td>
+    <td>daromeror@correo.udistrital.edu.co</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Paula Avendaño</td>
     <td>Github: paulitaavc@gmail.com</td>
     <td></td>
@@ -60,13 +67,6 @@ Esta página provee los datos de contacto y de interés que tienen los miembros 
     <td>Nicolas Meneses</td>
     <td>Github: nickomg2308</td>
     <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>David Romero</td>
-    <td>3057089079</td>
-    <td>daromeror@correo.udistrital.edu.co</td>
     <td></td>
     <td></td>
   </tr>
